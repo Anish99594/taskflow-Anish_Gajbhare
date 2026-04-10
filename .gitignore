@@ -8,3 +8,6 @@ dist/
 backend/tmp/
 .idea/
 .vscode/
+
+# Drop macOS screenshots here if you replace docs/dashboard.png; keep repo asset in docs/
+Screenshot*.png

@@ -1,5 +1,10 @@
 # TaskFlow
 
+<div align="center">
+  <img src="docs/dashboard.png" alt="TaskFlow dashboard — project board with tasks grouped by status (To do, In progress, Done)" width="920" />
+  <p><em>Project detail view in the web app (Docker Compose stack).</em></p>
+</div>
+
 ## 1. Overview
 
 TaskFlow is a small full-stack task manager: users register and sign in, create projects, add tasks with status/priority/assignee/due dates, and collaborate by assigning work. The stack is **Go 1.22** (Chi router, pgx, golang-migrate, JWT + bcrypt), **PostgreSQL 16**, **React 19 + TypeScript + Vite**, and **MUI v9** for UI. Docker Compose brings up database, API, and a static frontend served by nginx.
